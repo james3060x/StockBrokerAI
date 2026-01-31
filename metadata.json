@@ -1,0 +1,7 @@
+{
+  "name": "Stock Broker AI (股票经纪人)",
+  "description": "A sophisticated AI-powered portfolio manager with OCR position entry, core/satellite allocation strategy, and behavioral analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
